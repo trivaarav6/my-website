@@ -94,3 +94,9 @@ Try answering these questions before revealing the answers!
 > "Any Given Sunday" — anything can happen in the NFL.
 
 **Thanks for visiting my NFL fan page!** 🏈
+
+## 🤖 Explore My AI Page
+
+Interested in artificial intelligence?
+
+[Visit My AI Page](./nfl.html)
