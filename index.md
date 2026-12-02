@@ -95,8 +95,4 @@ Try answering these questions before revealing the answers!
 
 **Thanks for visiting my NFL fan page!** 🏈
 
-## 🤖 Explore My AI Page
-
-Interested in artificial intelligence?
-
-[Visit My AI Page](./nfl.html)
+[🤖 Visit My AI Page](./ai.html)
