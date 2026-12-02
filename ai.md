@@ -77,3 +77,7 @@ However, responsible development is important. AI systems should be designed wit
 ---
 
 **Thanks for exploring the world of AI!** 🤖
+
+## 🏠 Back to Homepage
+
+[Return to the NFL Homepage](./index.md)
